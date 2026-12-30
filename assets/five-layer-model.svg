@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="五层校验模型：注意力、叙事、感知、关系、系统，五层为乘法关系">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", "Noto Sans CJK JP", system-ui, sans-serif; }
+      .h1 { font-size: 40px; font-weight: 700; fill: #0F172A; }
+      .sub { font-size: 19px; fill: #64748B; }
+      .brand { font-size: 16px; fill: #94A3B8; }
+      .num { font-size: 24px; font-weight: 700; fill: #FFFFFF; }
+      .numsub { font-size: 14px; fill: #CBD5E1; }
+      .layer { font-size: 24px; font-weight: 700; fill: #0F172A; }
+      .desc { font-size: 17px; fill: #64748B; }
+      .line1 { font-size: 17px; font-weight: 600; fill: #0F172A; }
+      .line2 { font-size: 15px; fill: #64748B; }
+      .formula { font-size: 24px; font-weight: 700; fill: #F8FAFC; }
+      .formulasub { font-size: 16px; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="800" rx="28" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <text class="h1" x="64" y="76">五层校验模型</text>
+  <text class="sub" x="64" y="112">短视频不是灵感产物，是五个依次衰减、且每一层都要过线的环节</text>
+  <text class="brand" x="1136" y="76" text-anchor="end">vic-ai-topic-skill</text>
+
+  <!-- L1 -->
+  <rect x="64" y="140" width="1072" height="96" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <path d="M78 140 h76 a14 14 0 0 1 14 14 v68 a14 14 0 0 1 -14 14 h-76 z" fill="#0F172A"/>
+  <text class="num" x="116" y="186" text-anchor="middle">L1</text>
+  <text class="numsub" x="116" y="210" text-anchor="middle">钩子</text>
+  <text class="layer" x="188" y="184">注意力层</text>
+  <text class="desc" x="188" y="212">前 3 秒 · 决定能不能进下一档流量池</text>
+  <text class="line1" x="1120" y="182" text-anchor="end">3 秒留存 ≥ 65%</text>
+  <text class="line2" x="1120" y="208" text-anchor="end">首帧有信息 · 无片头 · 无自我介绍</text>
+
+  <!-- L2 -->
+  <rect x="64" y="246" width="1072" height="96" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <path d="M78 246 h76 a14 14 0 0 1 14 14 v68 a14 14 0 0 1 -14 14 h-76 z" fill="#0F172A"/>
+  <text class="num" x="116" y="292" text-anchor="middle">L2</text>
+  <text class="numsub" x="116" y="316" text-anchor="middle">主线</text>
+  <text class="layer" x="188" y="290">叙事层</text>
+  <text class="desc" x="188" y="318">一条视频只兑现一个承诺</text>
+  <text class="line1" x="1120" y="288" text-anchor="end">主线能被一句话复述</text>
+  <text class="line2" x="1120" y="314" text-anchor="end">共情 / 有用 / 好奇，三类择一不混</text>
+
+  <!-- L3 -->
+  <rect x="64" y="352" width="1072" height="96" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <path d="M78 352 h76 a14 14 0 0 1 14 14 v68 a14 14 0 0 1 -14 14 h-76 z" fill="#0F172A"/>
+  <text class="num" x="116" y="398" text-anchor="middle">L3</text>
+  <text class="numsub" x="116" y="422" text-anchor="middle">镜头</text>
+  <text class="layer" x="188" y="396">感知层</text>
+  <text class="desc" x="188" y="424">把理解成本压到最低</text>
+  <text class="line1" x="1120" y="394" text-anchor="end">9:16 · 字幕每行 ≤ 14 字</text>
+  <text class="line2" x="1120" y="420" text-anchor="end">每 8–12 秒一次视觉变化 · 3 秒无新信息即剪</text>
+
+  <!-- L4 -->
+  <rect x="64" y="458" width="1072" height="96" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <path d="M78 458 h76 a14 14 0 0 1 14 14 v68 a14 14 0 0 1 -14 14 h-76 z" fill="#0F172A"/>
+  <text class="num" x="116" y="504" text-anchor="middle">L4</text>
+  <text class="numsub" x="116" y="528" text-anchor="middle">问句</text>
+  <text class="layer" x="188" y="502">关系层</text>
+  <text class="desc" x="188" y="530">把「看完」转成社交行为</text>
+  <text class="line1" x="1120" y="500" text-anchor="end">结尾一个可执行的具体问句</text>
+  <text class="line2" x="1120" y="526" text-anchor="end">互动率 ≥ 3% · 评论优于点赞</text>
+
+  <!-- L5 -->
+  <rect x="64" y="564" width="1072" height="96" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <path d="M78 564 h76 a14 14 0 0 1 14 14 v68 a14 14 0 0 1 -14 14 h-76 z" fill="#0F172A"/>
+  <text class="num" x="116" y="610" text-anchor="middle">L5</text>
+  <text class="numsub" x="116" y="634" text-anchor="middle">红线</text>
+  <text class="layer" x="188" y="608">系统层</text>
+  <text class="desc" x="188" y="636">平台适配与合规，不进低质池</text>
+  <text class="line1" x="1120" y="606" text-anchor="end">红线零命中</text>
+  <text class="line2" x="1120" y="632" text-anchor="end">画面原创 · 热点必须接得住变现</text>
+
+  <!-- formula -->
+  <rect x="64" y="682" width="1072" height="82" rx="16" fill="#0F172A"/>
+  <text class="formula" x="600" y="718" text-anchor="middle">传播效率 = 留存 × 主线清晰度 × 观看体验 × 社交转化 × 合规系数</text>
+  <text class="formulasub" x="600" y="746" text-anchor="middle">乘法，不是加法：任一层归零，整条视频归零</text>
+</svg>
