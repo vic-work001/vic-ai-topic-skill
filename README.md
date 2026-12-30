@@ -10,7 +10,7 @@
 
 这个 Skill 不是"帮你多想几个标题"，它建立在一套可以逐层验收的内容模型上——**标题只决定第一层，后面四层决定这条视频能不能活**。
 
-<img src="assets/five-layer-model.png" alt="五层校验模型：注意力、叙事、感知、关系、系统，五层为乘法关系" width="900">
+<img src="assets/five-layer-model-2x.png" alt="五层校验模型：注意力、叙事、感知、关系、系统，五层为乘法关系" width="900">
 
 五层之间是**乘法**关系，不是加法：
 
@@ -136,7 +136,7 @@ references/
 scripts/
   score_topics.py           六维加权打分，输出排序与分层
 assets/
-  five-layer-model.png     五层模型结构图（README 顶部那张，2400×1720）
+  five-layer-model-2x.png   五层模型结构图（README 顶部那张，2400×1720）
   five-layer-model.svg     图的源文件，可改配色和文案后重新导出
   account-profile-template.md  账号档案空模板
 examples/
