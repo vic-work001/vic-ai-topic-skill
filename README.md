@@ -38,7 +38,7 @@
 
 ## 一个例子
 
-**输入**：讲小白怎么用好 AI 工具
+**输入**：小白怎么用好 AI 工具
 
 **输出**：
 
@@ -102,7 +102,7 @@ git clone https://github.com/vic-work001/vic-ai-topic-skill.git ~/.claude/skills
 
 ## 一句话用法
 
-> 给我 10 个标题：讲小白怎么用好 AI 工具
+> 给我 10 个标题：小白怎么用好 AI 工具
 
 想继续做一条完整的视频：
 
